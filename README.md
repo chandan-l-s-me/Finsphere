@@ -6,6 +6,10 @@ Personal finance analysis and recommendation platform (backend + modern React fr
 
 FinSphere 2.0 ingests users' transaction data (CSV or PDFs), runs a pipeline of agents to analyze finances, produces AI-enhanced insights, computes a FairScore-like credit metric, and offers investment recommendations. The project contains a Python FastAPI backend and a React/Vite frontend.
 
+## Video Demo
+
+[![Watch the video](https://img.youtube.com/vi/87VcoyG8Ngo/maxresdefault.jpg)](https://youtu.be/87VcoyG8Ngo)
+
 ## High-level features
 
 - Upload CSV / PDF transaction files
