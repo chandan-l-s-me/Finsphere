@@ -172,11 +172,4 @@ By default Vite dev server often runs on port 5173. The backend CORS in `main.py
 
 Specify a license for the project (not included in this repo). Add a `LICENSE` file as needed.
 
----
 
-If you'd like, I can:
-- add `README.md` to the root of `FINSPHERE/` instead of workspace root,
-- add example `.env.example` with placeholders (GEMINI_API_KEY),
-- add a short Postman collection or curl examples for the API endpoints.
- 
-Tell me which extras you'd like and I will add them.
